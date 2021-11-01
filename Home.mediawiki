@@ -1,1 +1,5 @@
 Welcome to the BayesOptFatigue wiki!
+
+Draft documentation for BayesOptFatigue:
+https://docs.google.com/document/d/1t2dlV2rTOmiqY5EuO6B_DzpQ0POZvjayZXk-zkVKYzI/edit?usp=sharing
+
